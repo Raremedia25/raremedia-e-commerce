@@ -68,6 +68,21 @@ Open the address Vite prints, normally `http://localhost:5173`.
 
 Copy `frontend/.env.example` to `frontend/.env` and fill it in. Only the anon/publishable key belongs here. Never put a `service_role` / secret key or a payment provider secret in a `VITE_*` variable: everything in `VITE_*` is shipped to the browser.
 
+## Online site (GitHub Pages)
+
+The shop is hosted at **https://raremedia25.github.io/raremedia-e-commerce/** from the `gh-pages` branch of this repository.
+
+To put a new version online after changing the site:
+
+```bash
+cd frontend
+npm run deploy
+```
+
+This builds the site with `frontend/.env` and replaces the `gh-pages` branch. GitHub shows the new version after a minute or two. Database changes are separate: run new migration files in the Supabase SQL Editor.
+
+In Supabase → Authentication → URL Configuration, the Site URL must be the address above and Redirect URLs must include `https://raremedia25.github.io/raremedia-e-commerce/**`, or the links in confirmation and password emails will not open the site.
+
 ## Set up the database
 
 **New Supabase project:** paste the whole of `backend/supabase/setup_all.sql` into the SQL Editor and run it once.
