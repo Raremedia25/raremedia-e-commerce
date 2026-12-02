@@ -1,0 +1,3327 @@
+[
+ {
+  "category": "electronics",
+  "name": "Wireless Earbuds with Charging Case",
+  "slug": "wireless-earbuds-with-charging-case",
+  "sku": "RM-ELE-101",
+  "description": "Compact true-wireless earbuds with a pocket charging case and clear call quality.",
+  "price": 35000,
+  "stock": 40,
+  "image": "https://live.staticflickr.com/65535/52063601444_87d8b1d840_b.jpg",
+  "gallery": [],
+  "alt": "Wireless Earbuds with Charging Case",
+  "options": [
+   {
+    "name": "Colour",
+    "values": [
+     {
+      "label": "Black"
+     },
+     {
+      "label": "White"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "electronics",
+  "name": "Android Smartphone",
+  "slug": "android-smartphone-128gb",
+  "sku": "RM-ELE-102",
+  "description": "A dependable 6.5-inch smartphone with a sharp camera and an all-day battery. Choose your storage and colour.",
+  "price": 285000,
+  "stock": 15,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/O4V3KXZI1T.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/IU6HNPC2NT.jpg"
+  ],
+  "alt": "Android Smartphone",
+  "promotion": "Tech Week",
+  "options": [
+   {
+    "name": "Storage",
+    "values": [
+     {
+      "label": "128GB"
+     },
+     {
+      "label": "256GB",
+      "price_delta": 60000
+     }
+    ]
+   },
+   {
+    "name": "Colour",
+    "values": [
+     {
+      "label": "Black"
+     },
+     {
+      "label": "Silver"
+     },
+     {
+      "label": "Blue"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "electronics",
+  "name": "10-inch Tablet",
+  "slug": "10-inch-tablet",
+  "sku": "RM-ELE-103",
+  "description": "A slim 10-inch tablet for reading, video calls and entertainment. Choose the storage you need.",
+  "price": 240000,
+  "stock": 12,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/KCEVT4PCQ1.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/BDP8ZAPF2Z.jpg"
+  ],
+  "alt": "10-inch Tablet",
+  "options": [
+   {
+    "name": "Storage",
+    "values": [
+     {
+      "label": "64GB"
+     },
+     {
+      "label": "128GB",
+      "price_delta": 40000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "electronics",
+  "name": "Camera Zoom Lens",
+  "slug": "camera-zoom-lens",
+  "sku": "RM-ELE-104",
+  "description": "A versatile zoom lens for sharper portraits and distant subjects.",
+  "price": 145000,
+  "stock": 8,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZybGVuc19jdXBfdHJpbmtiZWNoZXJfNjQwODYxLWltYWdlLWt5YmI2bDBjLmpwZw.jpg",
+  "gallery": [],
+  "alt": "Camera Zoom Lens",
+  "options": []
+ },
+ {
+  "category": "electronics",
+  "name": "43-inch Smart TV",
+  "slug": "43-inch-smart-tv",
+  "sku": "RM-ELE-105",
+  "description": "Full HD smart television with built-in streaming apps.",
+  "price": 420000,
+  "stock": 8,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNjE0My1pbWFnZS1rd3Z3dHpydS5qcGc.jpg",
+  "gallery": [],
+  "alt": "43-inch Smart TV",
+  "options": []
+ },
+ {
+  "category": "electronics",
+  "name": "Digital Camera",
+  "slug": "digital-camera",
+  "sku": "RM-ELE-106",
+  "description": "Easy-to-use digital camera for sharp photos and video.",
+  "price": 380000,
+  "stock": 6,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/XRADPUVNSC.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/ZOEWJKFUTB.jpg"
+  ],
+  "alt": "Digital Camera",
+  "options": []
+ },
+ {
+  "category": "electronics",
+  "name": "Waterproof Bluetooth Shower Speaker",
+  "slug": "waterproof-bluetooth-shower-speaker",
+  "sku": "RM-ELE-107",
+  "description": "A splash-proof speaker with a suction cup for music in the bathroom or kitchen.",
+  "price": 18000,
+  "stock": 30,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/6YKX7ISVPN.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/ITH1A9090C.jpg"
+  ],
+  "alt": "Waterproof Bluetooth Shower Speaker",
+  "options": []
+ },
+ {
+  "category": "electronics",
+  "name": "Fast Charger and USB-C Cable",
+  "slug": "fast-charger-and-usb-c-cable",
+  "sku": "RM-ELE-108",
+  "description": "Fast wall charger supplied with a durable USB-C cable.",
+  "price": 12000,
+  "stock": 80,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxNTk1MTcwLWltYWdlLWt3dnhxcmFnLmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxNTk1MTcxLWltYWdlLWt3dnZxeDI0LmpwZw.jpg"
+  ],
+  "alt": "Fast Charger and USB-C Cable",
+  "options": []
+ },
+ {
+  "category": "electronics",
+  "name": "Fitness Tracker Band",
+  "slug": "fitness-tracker-band",
+  "sku": "RM-ELE-109",
+  "description": "Tracks steps, heart rate and sleep, with a week-long battery.",
+  "price": 42000,
+  "stock": 30,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2JzMjAwLWltYWdlLmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2JzMjE1LWltYWdlLmpwZw.jpg"
+  ],
+  "alt": "Fitness Tracker Band",
+  "promotion": "Category Picks",
+  "options": [
+   {
+    "name": "Colour",
+    "values": [
+     {
+      "label": "Black"
+     },
+     {
+      "label": "Blue"
+     },
+     {
+      "label": "Green"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "electronics",
+  "name": "Over-Ear Studio Headphones",
+  "slug": "over-ear-studio-headphones",
+  "sku": "RM-ELE-110",
+  "description": "Comfortable wired headphones with balanced, detailed sound.",
+  "price": 58000,
+  "stock": 22,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/1Y69ONYCCZ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/16FDCF0DFC.jpg"
+  ],
+  "alt": "Over-Ear Studio Headphones",
+  "promotion": "Tech Week",
+  "options": []
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Women’s Printed T-Shirt",
+  "slug": "womens-printed-t-shirt",
+  "sku": "RM-FAS-101",
+  "description": "Soft cotton T-shirt with a printed design and a relaxed fit.",
+  "price": 9000,
+  "stock": 80,
+  "image": "https://live.staticflickr.com/65535/51974969566_facec1a27a_b.jpg",
+  "gallery": [],
+  "alt": "Women’s Printed T-Shirt",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     },
+     {
+      "label": "XL"
+     }
+    ]
+   },
+   {
+    "name": "Colour",
+    "values": [
+     {
+      "label": "White"
+     },
+     {
+      "label": "Black"
+     },
+     {
+      "label": "Pink"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Classic Denim Jeans",
+  "slug": "classic-denim-jeans",
+  "sku": "RM-FAS-102",
+  "description": "Hard-wearing straight-leg jeans in classic blue denim.",
+  "price": 26000,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/BCRQWOTPWM.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/VM5QPG2JT1.jpg"
+  ],
+  "alt": "Classic Denim Jeans",
+  "promotion": "Category Picks",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "30"
+     },
+     {
+      "label": "32"
+     },
+     {
+      "label": "34"
+     },
+     {
+      "label": "36"
+     },
+     {
+      "label": "38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Women’s Red Dress",
+  "slug": "womens-red-dress",
+  "sku": "RM-FAS-103",
+  "description": "A fitted red dress for evenings out and special occasions.",
+  "price": 32000,
+  "stock": 25,
+  "image": "https://live.staticflickr.com/65535/52355242699_3ab66f85d2_b.jpg",
+  "gallery": [],
+  "alt": "Women’s Red Dress",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     },
+     {
+      "label": "XL"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Men’s Formal Shirt and Tie",
+  "slug": "mens-formal-shirt-and-tie",
+  "sku": "RM-FAS-104",
+  "description": "Crisp long-sleeved shirt with a matching tie for the office and special occasions.",
+  "price": 22000,
+  "stock": 35,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/J18ZCO3IPA.jpg",
+  "gallery": [],
+  "alt": "Men’s Formal Shirt and Tie",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     },
+     {
+      "label": "XL"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Leather Belt",
+  "slug": "leather-belt",
+  "sku": "RM-FAS-105",
+  "description": "Genuine leather belt with a polished metal buckle.",
+  "price": 12000,
+  "stock": 60,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/DFDGN6Q757.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/OJZ1IVLAPK.jpg"
+  ],
+  "alt": "Leather Belt",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Women’s Handbag",
+  "slug": "womens-handbag",
+  "sku": "RM-FAS-106",
+  "description": "Structured handbag with room for daily essentials.",
+  "price": 45000,
+  "stock": 18,
+  "image": "https://live.staticflickr.com/65535/53097411519_42d7b84168_b.jpg",
+  "gallery": [],
+  "alt": "Women’s Handbag",
+  "options": []
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Hooded Sweatshirt",
+  "slug": "hooded-sweatshirt",
+  "sku": "RM-FAS-107",
+  "description": "Warm fleece-lined hoodie with a front pocket.",
+  "price": 28000,
+  "stock": 30,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/XZCLXHGALF.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/03VHGM3VIB.jpg"
+  ],
+  "alt": "Hooded Sweatshirt",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     },
+     {
+      "label": "XL"
+     }
+    ]
+   },
+   {
+    "name": "Colour",
+    "values": [
+     {
+      "label": "Grey"
+     },
+     {
+      "label": "Black"
+     },
+     {
+      "label": "Navy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Men’s Leather Shoes",
+  "slug": "mens-leather-shoes",
+  "sku": "RM-FAS-108",
+  "description": "Smart leather lace-ups with a cushioned insole.",
+  "price": 55000,
+  "stock": 20,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA2MTIxLXdpa2ltZWRpYS1pbWFnZS1rb3dldWpncy5qcGc.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/DC246EC89C.jpg"
+  ],
+  "alt": "Men’s Leather Shoes",
+  "options": [
+   {
+    "name": "Shoe size",
+    "values": [
+     {
+      "label": "39"
+     },
+     {
+      "label": "40"
+     },
+     {
+      "label": "41"
+     },
+     {
+      "label": "42"
+     },
+     {
+      "label": "43"
+     },
+     {
+      "label": "44"
+     },
+     {
+      "label": "45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Women’s High Heels",
+  "slug": "womens-high-heels",
+  "sku": "RM-FAS-109",
+  "description": "Elegant high-heeled shoes for dressing up.",
+  "price": 38000,
+  "stock": 16,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNDIxMi1pbWFnZS1rd3lzZ3pzNi5qcGc.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4Nzc3NjkwLWltYWdlLWt3dnYxajBiLmpwZw.jpg"
+  ],
+  "alt": "Women’s High Heels",
+  "options": [
+   {
+    "name": "Shoe size",
+    "values": [
+     {
+      "label": "36"
+     },
+     {
+      "label": "37"
+     },
+     {
+      "label": "38"
+     },
+     {
+      "label": "39"
+     },
+     {
+      "label": "40"
+     },
+     {
+      "label": "41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "fashion-clothing",
+  "name": "Men’s Leather Jacket",
+  "slug": "mens-leather-jacket",
+  "sku": "RM-FAS-110",
+  "description": "A classic leather jacket that keeps out the evening chill.",
+  "price": 85000,
+  "stock": 14,
+  "image": "https://live.staticflickr.com/65535/51914848526_fbf72b0b84_b.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/DK118BUX57.jpg"
+  ],
+  "alt": "Men’s Leather Jacket",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     },
+     {
+      "label": "XL"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Non-Stick Frying Pan",
+  "slug": "non-stick-frying-pan",
+  "sku": "RM-HOM-101",
+  "description": "A 28cm non-stick pan that heats evenly and cleans easily.",
+  "price": 18000,
+  "stock": 40,
+  "image": "https://live.staticflickr.com/65535/54005728270_63432fe1ca_b.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/VRYNATWMR9.jpg"
+  ],
+  "alt": "Non-Stick Frying Pan",
+  "options": []
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Stainless Steel Cooking Pot Set",
+  "slug": "stainless-steel-cooking-pot-set",
+  "sku": "RM-HOM-102",
+  "description": "Set of three stainless steel pots with glass lids.",
+  "price": 65000,
+  "stock": 15,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/IZYP5AYVUD.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/51392569401_3850ff99e9_b.jpg"
+  ],
+  "alt": "Stainless Steel Cooking Pot Set",
+  "options": []
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Kitchen Knife Set",
+  "slug": "kitchen-knife-set",
+  "sku": "RM-HOM-103",
+  "description": "Five sharp stainless steel knives with a storage block.",
+  "price": 30000,
+  "stock": 22,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2lzOTgwMC1pbWFnZS1rd3Z3c2RmOS5qcGc.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2NsYXJrMTk5Ni0tOS0tMjAtLTEtMTItaW1hZ2UuanBn.jpg"
+  ],
+  "alt": "Kitchen Knife Set",
+  "options": []
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Dinner Plate Set",
+  "slug": "dinner-plate-set",
+  "sku": "RM-HOM-104",
+  "description": "Twelve-piece ceramic dinner set for six people.",
+  "price": 36000,
+  "stock": 18,
+  "image": "https://live.staticflickr.com/65535/53903422305_928256293a_b.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2xyL21pYTEyNzExNy1pbWFnZS5qcGc.jpg"
+  ],
+  "alt": "Dinner Plate Set",
+  "options": []
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Glass Storage Jars",
+  "slug": "glass-storage-jars",
+  "sku": "RM-HOM-105",
+  "description": "Airtight glass jars to keep dry foods fresh.",
+  "price": 15000,
+  "stock": 35,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/1BKJSJJXC8.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/O04CQLRPIA.jpg"
+  ],
+  "alt": "Glass Storage Jars",
+  "options": [
+   {
+    "name": "Set",
+    "values": [
+     {
+      "label": "3 jars"
+     },
+     {
+      "label": "6 jars",
+      "price_delta": 12000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Wooden Cutting Board",
+  "slug": "wooden-cutting-board",
+  "sku": "RM-HOM-106",
+  "description": "Solid wooden board for chopping and serving.",
+  "price": 11000,
+  "stock": 50,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMTYxMzgyLWltYWdlLWt3dnc4bWFsLmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2Zya25pZmVfY3V0dGluZ19ib2FyZF9raXRjaGVuLWltYWdlLWt5YmRieHpjLmpwZw.jpg"
+  ],
+  "alt": "Wooden Cutting Board",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Cotton Bed Sheet Set",
+  "slug": "cotton-bed-sheet-set",
+  "sku": "RM-HOM-107",
+  "description": "Soft cotton sheets with two pillowcases. Choose the bed size.",
+  "price": 42000,
+  "stock": 20,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/M0YZ9Q79DZ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/9DRJGBVAEP.jpg"
+  ],
+  "alt": "Cotton Bed Sheet Set",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "Single"
+     },
+     {
+      "label": "Double",
+      "price_delta": 8000
+     },
+     {
+      "label": "King",
+      "price_delta": 15000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Decorative Throw Pillow",
+  "slug": "decorative-throw-pillow",
+  "sku": "RM-HOM-108",
+  "description": "A comfortable cushion that brightens any sofa or bed.",
+  "price": 9500,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/JRHSFSKQZQ.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/55501050571_5b67895054_b.jpg"
+  ],
+  "alt": "Decorative Throw Pillow",
+  "options": []
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Wall Clock",
+  "slug": "wall-clock",
+  "sku": "RM-HOM-109",
+  "description": "Quiet, easy-to-read wall clock for any room.",
+  "price": 14000,
+  "stock": 28,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/PFD4T6FBTZ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/NP4PTJZ6C3.jpg"
+  ],
+  "alt": "Wall Clock",
+  "options": []
+ },
+ {
+  "category": "home-kitchen",
+  "name": "Drinking Glass Set",
+  "slug": "drinking-glass-set",
+  "sku": "RM-HOM-110",
+  "description": "Set of six clear everyday tumblers.",
+  "price": 13000,
+  "stock": 32,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2xyL21pYTE3NzY3LWltYWdlLmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA3L21pYTE3Nzg0LWltYWdlLmpwZw.jpg"
+  ],
+  "alt": "Drinking Glass Set",
+  "options": []
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Moisturising Face Cream",
+  "slug": "moisturising-face-cream",
+  "sku": "RM-BEA-101",
+  "description": "Daily cream that keeps skin soft and hydrated.",
+  "price": 16000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/GRQG0LUZMW.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/FA7UVQPL7W.jpg"
+  ],
+  "alt": "Moisturising Face Cream",
+  "options": []
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Herbal Shampoo",
+  "slug": "herbal-shampoo",
+  "sku": "RM-BEA-102",
+  "description": "Gentle shampoo for clean, healthy-looking hair.",
+  "price": 9000,
+  "stock": 55,
+  "image": "https://live.staticflickr.com/65535/53686170194_961a304408_b.jpg",
+  "gallery": [],
+  "alt": "Herbal Shampoo",
+  "options": [
+   {
+    "name": "Volume",
+    "values": [
+     {
+      "label": "250 ml"
+     },
+     {
+      "label": "500 ml",
+      "price_delta": 6000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Eau de Parfum",
+  "slug": "eau-de-parfum",
+  "sku": "RM-BEA-103",
+  "description": "A long-lasting fragrance with fresh floral notes.",
+  "price": 48000,
+  "stock": 20,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/0BZ1W3NNQK.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZycGVyZnVtZV9ib3R0bGVfZ2xhc3NfYm90dGxlcy1pbWFnZS1rejJlN2RtNi5qcGc.jpg"
+  ],
+  "alt": "Eau de Parfum",
+  "promotion": "Category Picks",
+  "options": [
+   {
+    "name": "Volume",
+    "values": [
+     {
+      "label": "50 ml"
+     },
+     {
+      "label": "100 ml",
+      "price_delta": 30000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Matte Lipstick",
+  "slug": "matte-lipstick",
+  "sku": "RM-BEA-104",
+  "description": "Richly pigmented matte lipstick that stays put.",
+  "price": 11000,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/7BQYY7CGAE.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/NSV6AQHTLP.jpg"
+  ],
+  "alt": "Matte Lipstick",
+  "options": [
+   {
+    "name": "Colour",
+    "values": [
+     {
+      "label": "Red"
+     },
+     {
+      "label": "Pink"
+     },
+     {
+      "label": "Nude"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Makeup Brush Set",
+  "slug": "makeup-brush-set",
+  "sku": "RM-BEA-105",
+  "description": "Ten soft brushes for face and eye makeup.",
+  "price": 19000,
+  "stock": 25,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/PZ0Z7K0JRR.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/IJSBS0EFPO.jpg"
+  ],
+  "alt": "Makeup Brush Set",
+  "options": []
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Natural Bar Soap",
+  "slug": "natural-bar-soap",
+  "sku": "RM-BEA-106",
+  "description": "Mild soap made with natural oils.",
+  "price": 3500,
+  "stock": 120,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/AULHEZDSCC.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/BAP2TUBT3D.jpg"
+  ],
+  "alt": "Natural Bar Soap",
+  "options": []
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Hair Dryer",
+  "slug": "hair-dryer",
+  "sku": "RM-BEA-107",
+  "description": "Fast-drying hair dryer with two heat settings.",
+  "price": 34000,
+  "stock": 16,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NTc5MzAzLWltYWdlLWt3dnZiaHk1LmpwZw.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/D5CG6JAYN3.jpg"
+  ],
+  "alt": "Hair Dryer",
+  "options": []
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Handmade Soap Gift Set",
+  "slug": "handmade-soap-gift-set",
+  "sku": "RM-BEA-108",
+  "description": "A colourful set of handmade soaps, ready to give as a gift.",
+  "price": 9000,
+  "stock": 40,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMDU0MTgzLXdpa2ltZWRpYS1pbWFnZS1rb3dmN2pqcC5qcGc.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMDUzNzg5LXdpa2ltZWRpYS1pbWFnZS1rb3dqaTNoZi5qcGc.jpg"
+  ],
+  "alt": "Handmade Soap Gift Set",
+  "options": []
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Nail Polish Set",
+  "slug": "nail-polish-set",
+  "sku": "RM-BEA-109",
+  "description": "Six glossy nail colours for every mood.",
+  "price": 10000,
+  "stock": 38,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/S6RLOBPAOZ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/6NKXF0MA7N.jpg"
+  ],
+  "alt": "Nail Polish Set",
+  "options": []
+ },
+ {
+  "category": "beauty-personal-care",
+  "name": "Electric Shaver",
+  "slug": "electric-shaver",
+  "sku": "RM-BEA-110",
+  "description": "Rechargeable shaver for a close, comfortable shave.",
+  "price": 46000,
+  "stock": 14,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvc3YxMjUwMzQtaW1hZ2Uta3d2dWlzeXcuanBn.jpg",
+  "gallery": [],
+  "alt": "Electric Shaver",
+  "options": []
+ },
+ {
+  "category": "computers-accessories",
+  "name": "14-inch Laptop",
+  "slug": "14-inch-laptop",
+  "sku": "RM-COM-101",
+  "description": "A lightweight 14-inch laptop with a fast SSD for work and study. Choose your memory and storage.",
+  "price": 650000,
+  "stock": 9,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/DUAHA1V312.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/F7OLW2SG0C.jpg"
+  ],
+  "alt": "14-inch Laptop",
+  "promotion": "Tech Week",
+  "options": [
+   {
+    "name": "Memory and storage",
+    "values": [
+     {
+      "label": "8GB / 256GB"
+     },
+     {
+      "label": "16GB / 512GB",
+      "price_delta": 150000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "computers-accessories",
+  "name": "Wireless Mouse",
+  "slug": "wireless-mouse",
+  "sku": "RM-COM-102",
+  "description": "Comfortable wireless mouse with a long battery life.",
+  "price": 12000,
+  "stock": 70,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/QUU0AQABSN.jpg",
+  "gallery": [],
+  "alt": "Wireless Mouse",
+  "options": []
+ },
+ {
+  "category": "computers-accessories",
+  "name": "Mechanical Keyboard",
+  "slug": "mechanical-keyboard",
+  "sku": "RM-COM-103",
+  "description": "Responsive mechanical keyboard built for long typing sessions.",
+  "price": 45000,
+  "stock": 25,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/FFPJ3S8U5Y.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/TCSL0ZGITJ.jpg"
+  ],
+  "alt": "Mechanical Keyboard",
+  "options": []
+ },
+ {
+  "category": "computers-accessories",
+  "name": "24-inch Monitor",
+  "slug": "24-inch-monitor",
+  "sku": "RM-COM-104",
+  "description": "Full HD monitor with thin bezels and an adjustable stand.",
+  "price": 190000,
+  "stock": 10,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/SLZRDLFT96.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/959IURDRGJ.jpg"
+  ],
+  "alt": "24-inch Monitor",
+  "options": []
+ },
+ {
+  "category": "computers-accessories",
+  "name": "USB Flash Drive",
+  "slug": "usb-flash-drive-64gb",
+  "sku": "RM-COM-105",
+  "description": "A pocket-sized USB flash drive for carrying files between computers. Choose the storage size.",
+  "price": 9000,
+  "stock": 100,
+  "image": "https://live.staticflickr.com/65535/52542756267_5825f2452f_b.jpg",
+  "gallery": [],
+  "alt": "USB Flash Drive",
+  "options": [
+   {
+    "name": "Storage",
+    "values": [
+     {
+      "label": "64GB"
+     },
+     {
+      "label": "128GB",
+      "price_delta": 7000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "computers-accessories",
+  "name": "External Hard Drive",
+  "slug": "external-hard-drive-1tb",
+  "sku": "RM-COM-106",
+  "description": "A portable hard drive for backups, photos and large files. Choose the storage size.",
+  "price": 85000,
+  "stock": 20,
+  "image": "https://live.staticflickr.com/65535/52030500513_8ec8a2e2d3_b.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxNTk1MjA0LWltYWdlLWt6MmUwMndqLmpwZw.jpg"
+  ],
+  "alt": "External Hard Drive",
+  "promotion": "Tech Week",
+  "options": [
+   {
+    "name": "Storage",
+    "values": [
+     {
+      "label": "1TB"
+     },
+     {
+      "label": "2TB",
+      "price_delta": 45000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "computers-accessories",
+  "name": "Leather Laptop Bag",
+  "slug": "leather-laptop-bag",
+  "sku": "RM-COM-107",
+  "description": "A padded leather bag that protects laptops up to 15.6 inches.",
+  "price": 32000,
+  "stock": 28,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/YK0PRWX6MC.jpg",
+  "gallery": [],
+  "alt": "Leather Laptop Bag",
+  "options": []
+ },
+ {
+  "category": "computers-accessories",
+  "name": "HD Webcam",
+  "slug": "hd-webcam",
+  "sku": "RM-COM-108",
+  "description": "Sharp HD webcam with a built-in microphone.",
+  "price": 38000,
+  "stock": 18,
+  "image": "https://live.staticflickr.com/65535/55553537577_fe91a6bd54_b.jpg",
+  "gallery": [],
+  "alt": "HD Webcam",
+  "options": []
+ },
+ {
+  "category": "computers-accessories",
+  "name": "Wi-Fi Router",
+  "slug": "wi-fi-router",
+  "sku": "RM-COM-109",
+  "description": "Dual-band router for fast, reliable home internet.",
+  "price": 55000,
+  "stock": 15,
+  "image": "https://live.staticflickr.com/65535/51958340087_c749a8f5bc_b.jpg",
+  "gallery": [],
+  "alt": "Wi-Fi Router",
+  "options": []
+ },
+ {
+  "category": "computers-accessories",
+  "name": "Laptop Stand",
+  "slug": "laptop-stand",
+  "sku": "RM-COM-110",
+  "description": "Raises your laptop to a comfortable viewing height.",
+  "price": 21000,
+  "stock": 30,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/JCXQS3IVWD.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/WTSQO9T3DK.jpg"
+  ],
+  "alt": "Laptop Stand",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Football Size 5",
+  "slug": "football-size-5",
+  "sku": "RM-SPO-101",
+  "description": "Durable match-size football for training and games.",
+  "price": 18000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/1Q2U0J72YG.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/LHHL7FKKVD.jpg"
+  ],
+  "alt": "Football Size 5",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Basketball",
+  "slug": "basketball",
+  "sku": "RM-SPO-102",
+  "description": "Grippy indoor and outdoor basketball.",
+  "price": 20000,
+  "stock": 30,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/XREEJO0CPH.jpg",
+  "gallery": [],
+  "alt": "Basketball",
+  "options": []
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Yoga Mat",
+  "slug": "yoga-mat",
+  "sku": "RM-SPO-103",
+  "description": "Non-slip mat for yoga, stretching and floor exercise.",
+  "price": 16000,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/O5USQD0F3M.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/NK0FIGBQJM.jpg"
+  ],
+  "alt": "Yoga Mat",
+  "options": [
+   {
+    "name": "Thickness",
+    "values": [
+     {
+      "label": "6 mm"
+     },
+     {
+      "label": "10 mm",
+      "price_delta": 4000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Dumbbell Pair",
+  "slug": "dumbbell-pair-5kg",
+  "sku": "RM-SPO-104",
+  "description": "A pair of dumbbells for strength training at home. Choose the weight that suits you.",
+  "price": 35000,
+  "stock": 20,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/QP7WI19WFG.jpg",
+  "gallery": [],
+  "alt": "Dumbbell Pair",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "5 kg"
+     },
+     {
+      "label": "10 kg",
+      "price_delta": 30000
+     },
+     {
+      "label": "15 kg",
+      "price_delta": 60000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Running Shoes",
+  "slug": "running-shoes",
+  "sku": "RM-SPO-105",
+  "description": "Cushioned, breathable shoes for road running.",
+  "price": 52000,
+  "stock": 24,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/645GI8G1W4.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/EWQYYB0G5A.jpg"
+  ],
+  "alt": "Running Shoes",
+  "options": [
+   {
+    "name": "Shoe size",
+    "values": [
+     {
+      "label": "39"
+     },
+     {
+      "label": "40"
+     },
+     {
+      "label": "41"
+     },
+     {
+      "label": "42"
+     },
+     {
+      "label": "43"
+     },
+     {
+      "label": "44"
+     },
+     {
+      "label": "45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Mountain Bicycle",
+  "slug": "mountain-bicycle",
+  "sku": "RM-SPO-106",
+  "description": "Sturdy 21-speed mountain bike for hills and rough roads.",
+  "price": 320000,
+  "stock": 6,
+  "image": "https://live.staticflickr.com/65535/51847241790_1ce298f0c7_b.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxNzM0NzI2LXdpa2ltZWRpYS1pbWFnZS1rb3dsaWE0bS5qcGc.jpg"
+  ],
+  "alt": "Mountain Bicycle",
+  "options": []
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Tennis Racket",
+  "slug": "tennis-racket",
+  "sku": "RM-SPO-107",
+  "description": "Lightweight racket suited to beginners and club players.",
+  "price": 48000,
+  "stock": 14,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/8ODE0WIMD9.jpg",
+  "gallery": [],
+  "alt": "Tennis Racket",
+  "options": []
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Camping Tent for 4",
+  "slug": "camping-tent-for-4",
+  "sku": "RM-SPO-108",
+  "description": "Weather-resistant tent that sleeps four.",
+  "price": 120000,
+  "stock": 8,
+  "image": "https://live.staticflickr.com/65535/51318549394_5f45df7abb_b.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/PTERNSNX0F.jpg"
+  ],
+  "alt": "Camping Tent for 4",
+  "options": []
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Skipping Rope",
+  "slug": "skipping-rope",
+  "sku": "RM-SPO-109",
+  "description": "Adjustable speed rope for cardio workouts.",
+  "price": 6000,
+  "stock": 80,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJzdWRkZW5fcnVzaF9zaW5nbGVfcm9wZV8xLWltYWdlLWt5Y2ZkNjBtLmpwZw.jpg",
+  "gallery": [],
+  "alt": "Skipping Rope",
+  "options": []
+ },
+ {
+  "category": "sports-outdoors",
+  "name": "Sports Water Bottle",
+  "slug": "sports-water-bottle",
+  "sku": "RM-SPO-110",
+  "description": "Leak-proof 750ml bottle for the gym and the road.",
+  "price": 8000,
+  "stock": 90,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/EBUJNKRBLV.jpg",
+  "gallery": [],
+  "alt": "Sports Water Bottle",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Plastic Building Bricks",
+  "slug": "plastic-building-bricks",
+  "sku": "RM-BAB-101",
+  "description": "A big box of colourful interlocking bricks for hours of building.",
+  "price": 16000,
+  "stock": 35,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4ODU4NzU4LWltYWdlLWt6MmViMWo1LmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2ZyYnVpbGRpbmdfYmxvY2tzX2NvbnN0cnVjdGlvbl9wbGF5LWltYWdlLmpwZw.jpg"
+  ],
+  "alt": "Plastic Building Bricks",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Baby Feeding Bottle Set",
+  "slug": "baby-feeding-bottle-set",
+  "sku": "RM-BAB-102",
+  "description": "Three anti-colic bottles for comfortable feeding.",
+  "price": 14000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/G9JKX5JNKH.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/51330190831_c27b1e62a5_b.jpg"
+  ],
+  "alt": "Baby Feeding Bottle Set",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Soft Teddy Bear",
+  "slug": "soft-teddy-bear",
+  "sku": "RM-BAB-103",
+  "description": "A cuddly teddy bear that makes a perfect gift.",
+  "price": 15000,
+  "stock": 35,
+  "image": "https://live.staticflickr.com/65535/53097229211_2b5d91eb29_b.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/54834188868_111913435e_b.jpg"
+  ],
+  "alt": "Soft Teddy Bear",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Wooden Building Blocks",
+  "slug": "wooden-building-blocks",
+  "sku": "RM-BAB-104",
+  "description": "Colourful wooden blocks that encourage creative play.",
+  "price": 18000,
+  "stock": 28,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/R8U6CVZ24Q.jpg",
+  "gallery": [],
+  "alt": "Wooden Building Blocks",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Children’s Story Books",
+  "slug": "childrens-story-books",
+  "sku": "RM-BAB-105",
+  "description": "A set of illustrated stories for early readers.",
+  "price": 12000,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/XDNPCSL1U2.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/WTI11TRZ8F.jpg"
+  ],
+  "alt": "Children’s Story Books",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Baby Clothing Set",
+  "slug": "baby-clothing-set",
+  "sku": "RM-BAB-106",
+  "description": "Soft cotton outfits for newborns and infants.",
+  "price": 16000,
+  "stock": 38,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/Q2NLOOVQBU.jpg",
+  "gallery": [],
+  "alt": "Baby Clothing Set",
+  "options": [
+   {
+    "name": "Age",
+    "values": [
+     {
+      "label": "0-3 months"
+     },
+     {
+      "label": "3-6 months"
+     },
+     {
+      "label": "6-12 months"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "baby-kids",
+  "name": "Kids’ School Backpack",
+  "slug": "kids-school-backpack",
+  "sku": "RM-BAB-107",
+  "description": "Light, roomy backpack sized for young learners.",
+  "price": 22000,
+  "stock": 30,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/T11P7UDT61.jpg",
+  "gallery": [],
+  "alt": "Kids’ School Backpack",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Toy Car Set",
+  "slug": "toy-car-set",
+  "sku": "RM-BAB-108",
+  "description": "A set of sturdy toy cars for endless racing.",
+  "price": 11000,
+  "stock": 50,
+  "image": "https://live.staticflickr.com/65535/55593520062_3fc834dc6e_b.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/54701697432_68887ef4b5_b.jpg"
+  ],
+  "alt": "Toy Car Set",
+  "options": []
+ },
+ {
+  "category": "baby-kids",
+  "name": "Children’s Bicycle",
+  "slug": "childrens-bicycle",
+  "sku": "RM-BAB-109",
+  "description": "A first bicycle with training wheels and a comfortable seat. Choose the wheel size for your child’s height.",
+  "price": 95000,
+  "stock": 9,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/KLSMMEWGNA.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/CIVH84GG03.jpg"
+  ],
+  "alt": "Children’s Bicycle",
+  "options": [
+   {
+    "name": "Wheel size",
+    "values": [
+     {
+      "label": "12 inch"
+     },
+     {
+      "label": "16 inch",
+      "price_delta": 15000
+     },
+     {
+      "label": "20 inch",
+      "price_delta": 30000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "baby-kids",
+  "name": "Colouring Pencil Set",
+  "slug": "colouring-pencil-set",
+  "sku": "RM-BAB-110",
+  "description": "Thirty-six bright colouring pencils in a sturdy box, for school and art at home.",
+  "price": 6500,
+  "stock": 85,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/UFDTNK6BWQ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/KDFVIYEYB2.jpg"
+  ],
+  "alt": "Colouring Pencil Set",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Car USB Charging Cable",
+  "slug": "car-usb-charging-cable",
+  "sku": "RM-AUT-101",
+  "description": "A durable cable for charging your phone on the road.",
+  "price": 6000,
+  "stock": 80,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2JzNTkxLWltYWdlLmpwZw.jpg",
+  "gallery": [],
+  "alt": "Car USB Charging Cable",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Car Tyre",
+  "slug": "car-tyre",
+  "sku": "RM-AUT-102",
+  "description": "An all-season tyre with strong grip in wet and dry conditions. Choose the size that fits your wheels.",
+  "price": 85000,
+  "stock": 16,
+  "image": "https://live.staticflickr.com/65535/54340023473_c42e0038ed_b.jpg",
+  "gallery": [],
+  "alt": "Car Tyre",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "14 inch"
+     },
+     {
+      "label": "15 inch",
+      "price_delta": 10000
+     },
+     {
+      "label": "16 inch",
+      "price_delta": 22000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "automotive",
+  "name": "Combination Spanner Set",
+  "slug": "combination-spanner-set",
+  "sku": "RM-AUT-103",
+  "description": "Chrome-vanadium spanners in the most used sizes.",
+  "price": 24000,
+  "stock": 28,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/F91K0WLE2D.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/O8DVPXYOIY.jpg"
+  ],
+  "alt": "Combination Spanner Set",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Pliers and Wrench Kit",
+  "slug": "pliers-and-wrench-kit",
+  "sku": "RM-AUT-104",
+  "description": "Pliers and adjustable wrenches for quick repairs.",
+  "price": 28000,
+  "stock": 22,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/FJ27FU6IAQ.jpg",
+  "gallery": [],
+  "alt": "Pliers and Wrench Kit",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Leather Car Seat Covers",
+  "slug": "leather-car-seat-covers",
+  "sku": "RM-AUT-105",
+  "description": "Fitted seat covers that protect and refresh your interior.",
+  "price": 55000,
+  "stock": 14,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4ODc3NTgzLWltYWdlLWt3dnhkd3NsLmpwZw.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/SF6UIKA8HT.jpg"
+  ],
+  "alt": "Leather Car Seat Covers",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Mechanic Tool Kit",
+  "slug": "mechanic-tool-kit",
+  "sku": "RM-AUT-106",
+  "description": "A complete socket and spanner set in a carry case.",
+  "price": 68000,
+  "stock": 12,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/M07SV6AMBD.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/0EM8WBGEVZ.jpg"
+  ],
+  "alt": "Mechanic Tool Kit",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Motorcycle Helmet",
+  "slug": "motorcycle-helmet",
+  "sku": "RM-AUT-107",
+  "description": "A full-face helmet with a clear visor and padded lining. Choose your size.",
+  "price": 48000,
+  "stock": 18,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/IDHVGQ9P8R.jpg",
+  "gallery": [],
+  "alt": "Motorcycle Helmet",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     },
+     {
+      "label": "XL"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "automotive",
+  "name": "Car Wash Kit",
+  "slug": "car-wash-kit",
+  "sku": "RM-AUT-108",
+  "description": "Shampoo, sponge and microfibre cloths for a spotless car.",
+  "price": 22000,
+  "stock": 30,
+  "image": "https://live.staticflickr.com/65535/53743569328_b75a7a9665_b.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/55180388211_c07d2418b8_b.jpg"
+  ],
+  "alt": "Car Wash Kit",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Steering Wheel Cover",
+  "slug": "steering-wheel-cover",
+  "sku": "RM-AUT-109",
+  "description": "A comfortable grip that protects the steering wheel.",
+  "price": 12000,
+  "stock": 40,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTA2MzEyNS1pbWFnZS1rejJlOHlkdi5qcGc.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/HDOKLRJ2PI.jpg"
+  ],
+  "alt": "Steering Wheel Cover",
+  "options": []
+ },
+ {
+  "category": "automotive",
+  "name": "Jumper Cables",
+  "slug": "jumper-cables",
+  "sku": "RM-AUT-110",
+  "description": "Heavy-duty cables to restart a flat battery.",
+  "price": 18000,
+  "stock": 26,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/T7T37KWY8G.jpg",
+  "gallery": [],
+  "alt": "Jumper Cables",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Hardcover Notebook",
+  "slug": "hardcover-notebook",
+  "sku": "RM-OFF-101",
+  "description": "A5 ruled notebook with a durable hard cover.",
+  "price": 5500,
+  "stock": 120,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/2H0QPGDVGZ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/RMLFV5PVU9.jpg"
+  ],
+  "alt": "Hardcover Notebook",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Ballpoint Pen Pack",
+  "slug": "ballpoint-pen-pack",
+  "sku": "RM-OFF-102",
+  "description": "Ten smooth-writing ballpoint pens.",
+  "price": 3000,
+  "stock": 200,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/QUDRF9ALH7.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/EEJM42JAOO.jpg"
+  ],
+  "alt": "Ballpoint Pen Pack",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Desk Organiser",
+  "slug": "desk-organiser",
+  "sku": "RM-OFF-103",
+  "description": "Keeps pens, notes and small items tidy.",
+  "price": 14000,
+  "stock": 35,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/D6MYE2WFJ9.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/0V4MVUGT47.jpg"
+  ],
+  "alt": "Desk Organiser",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Stapler",
+  "slug": "stapler",
+  "sku": "RM-OFF-104",
+  "description": "Sturdy stapler for everyday office use.",
+  "price": 6000,
+  "stock": 60,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJzdGFwbGVyX3JlZF9zdG9ja19waG90b2dyYXBoeS1pbWFnZS1reWJjcDdmNC5qcGc.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2Zyc3RhcGxlcl9vZmZpY2VfYXJ0aWNsZV8xNDI4MzMyLWltYWdlLWt5YmNwZWlqLmpwZw.jpg"
+  ],
+  "alt": "Stapler",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "A4 Printing Paper",
+  "slug": "a4-printing-paper",
+  "sku": "RM-OFF-105",
+  "description": "A ream of 500 bright white A4 sheets.",
+  "price": 7000,
+  "stock": 150,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvZnJwYXBlcl9yZWFtX3N0YWNrX3RpbnRlZC1pbWFnZS1reWNnMDdzdi5qcGc.jpg",
+  "gallery": [],
+  "alt": "A4 Printing Paper",
+  "options": [
+   {
+    "name": "Pack",
+    "values": [
+     {
+      "label": "1 ream"
+     },
+     {
+      "label": "5 reams",
+      "price_delta": 26000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "office-stationery",
+  "name": "Scientific Calculator",
+  "slug": "scientific-calculator",
+  "sku": "RM-OFF-106",
+  "description": "Scientific calculator approved for school and college.",
+  "price": 16000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/QXPCJWO3RW.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/VVXW9WBTB8.jpg"
+  ],
+  "alt": "Scientific Calculator",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Office Chair",
+  "slug": "office-chair",
+  "sku": "RM-OFF-107",
+  "description": "Adjustable chair with supportive mesh back.",
+  "price": 110000,
+  "stock": 10,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/N7FUTW0RY5.jpg",
+  "gallery": [],
+  "alt": "Office Chair",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Highlighter Set",
+  "slug": "highlighter-set",
+  "sku": "RM-OFF-108",
+  "description": "Six bright highlighters for study and work.",
+  "price": 4500,
+  "stock": 90,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvZnJwZW5zX2NvbG91cmVkX2hpZ2hsaWdodGVyc195ZWxsb3ctaW1hZ2Uta3ljZnpwdTEuanBn.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/30TRQTXKWJ.jpg"
+  ],
+  "alt": "Highlighter Set",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Document File Folders",
+  "slug": "document-file-folders",
+  "sku": "RM-OFF-109",
+  "description": "A pack of sturdy folders to organise documents.",
+  "price": 8000,
+  "stock": 70,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTMzMzM1MS1pbWFnZS1rd3Z3MnpsZy5qcGc.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMTYxMjMwLWltYWdlLWt3eXIzM3Z2LmpwZw.jpg"
+  ],
+  "alt": "Document File Folders",
+  "options": []
+ },
+ {
+  "category": "office-stationery",
+  "name": "Whiteboard",
+  "slug": "whiteboard",
+  "sku": "RM-OFF-110",
+  "description": "Magnetic whiteboard for planning and teaching.",
+  "price": 38000,
+  "stock": 15,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/16VYGB9PG5.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/CDC8HFPYWR.jpg"
+  ],
+  "alt": "Whiteboard",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Men’s Analog Wristwatch",
+  "slug": "mens-analog-wristwatch",
+  "sku": "RM-ACC-101",
+  "description": "Classic analog watch with a stainless steel case.",
+  "price": 45000,
+  "stock": 22,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZyZWVyYW5nZXBleGVsczA1NjU1LWltYWdlLWt6MmU0cXozLmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4OTQ4OTM0LWltYWdlLWt6MmViMTZwLmpwZw.jpg"
+  ],
+  "alt": "Men’s Analog Wristwatch",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Classic Bow Tie",
+  "slug": "classic-bow-tie",
+  "sku": "RM-ACC-102",
+  "description": "A black bow tie that completes formal wear.",
+  "price": 9000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/CEN8MILU27.jpg",
+  "gallery": [],
+  "alt": "Classic Bow Tie",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Aviator Sunglasses",
+  "slug": "aviator-sunglasses",
+  "sku": "RM-ACC-103",
+  "description": "Timeless aviator frames with UV protection.",
+  "price": 18000,
+  "stock": 35,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/EVAARS1W4M.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/1V4XONID9H.jpg"
+  ],
+  "alt": "Aviator Sunglasses",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Baseball Cap",
+  "slug": "baseball-cap",
+  "sku": "RM-ACC-104",
+  "description": "Adjustable cotton cap for sunny days.",
+  "price": 8000,
+  "stock": 70,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/QIJ4BAZL2D.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/XAL3MIM3OC.jpg"
+  ],
+  "alt": "Baseball Cap",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Silk Scarf",
+  "slug": "silk-scarf",
+  "sku": "RM-ACC-105",
+  "description": "A soft scarf that finishes any outfit.",
+  "price": 14000,
+  "stock": 30,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/LQZSN13S95.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/HKSJ19ZNPA.jpg"
+  ],
+  "alt": "Silk Scarf",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Silver Necklace",
+  "slug": "silver-necklace",
+  "sku": "RM-ACC-106",
+  "description": "Delicate silver-tone necklace for everyday wear.",
+  "price": 28000,
+  "stock": 18,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/JJ705MX4RQ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/B3FWPBJURM.jpg"
+  ],
+  "alt": "Silver Necklace",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Gold-Tone Earrings",
+  "slug": "gold-tone-earrings",
+  "sku": "RM-ACC-107",
+  "description": "Elegant earrings for special occasions.",
+  "price": 16000,
+  "stock": 26,
+  "image": "https://live.staticflickr.com/4340/37092980631_3ea4d9b951_b.jpg",
+  "gallery": [],
+  "alt": "Gold-Tone Earrings",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Folding Umbrella",
+  "slug": "folding-umbrella",
+  "sku": "RM-ACC-108",
+  "description": "Compact umbrella that fits in a bag.",
+  "price": 11000,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/45JIYYO371.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/MIFDXUR2VY.jpg"
+  ],
+  "alt": "Folding Umbrella",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Beaded Bracelet",
+  "slug": "beaded-bracelet",
+  "sku": "RM-ACC-109",
+  "description": "A handmade beaded bracelet in warm colours, strung on strong elastic to fit most wrists.",
+  "price": 9000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/RNURXWM3MN.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/M689PZ98VY.jpg"
+  ],
+  "alt": "Beaded Bracelet",
+  "options": []
+ },
+ {
+  "category": "accessories",
+  "name": "Men’s Necktie",
+  "slug": "mens-necktie",
+  "sku": "RM-ACC-110",
+  "description": "A smart tie for work and formal events.",
+  "price": 10000,
+  "stock": 36,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/XP2R14DJ20.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/OERP9XI9YB.jpg"
+  ],
+  "alt": "Men’s Necktie",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Electric Kettle",
+  "slug": "electric-kettle",
+  "sku": "RM-APP-101",
+  "description": "Boils 1.7 litres quickly and switches off automatically.",
+  "price": 22000,
+  "stock": 35,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJrZXR0bGVfd2F0ZXJfa2F6YW5fZWxlY3Ryb25pYy1pbWFnZS1reWJkZHdpNy5qcGc.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJlbGVjdHJpY19rZXR0bGVfcGxhc3RpY193aGl0ZS1pbWFnZS1reWNoOGlieC5qcGc.jpg"
+  ],
+  "alt": "Electric Kettle",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Blender",
+  "slug": "blender",
+  "sku": "RM-APP-102",
+  "description": "Powerful blender for juices, smoothies and sauces.",
+  "price": 38000,
+  "stock": 22,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/B7CBYNNKVF.jpg",
+  "gallery": [],
+  "alt": "Blender",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Microwave Oven",
+  "slug": "microwave-oven",
+  "sku": "RM-APP-103",
+  "description": "20-litre microwave for reheating and quick meals.",
+  "price": 145000,
+  "stock": 9,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvc3YyMTM3MzMtaW1hZ2Uta3d5bjQwbzQuanBn.jpg",
+  "gallery": [],
+  "alt": "Microwave Oven",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Steam Iron",
+  "slug": "steam-iron",
+  "sku": "RM-APP-104",
+  "description": "Steam iron that glides smoothly over every fabric.",
+  "price": 24000,
+  "stock": 28,
+  "image": "https://live.staticflickr.com/65535/52512161918_1a880995d9_b.jpg",
+  "gallery": [],
+  "alt": "Steam Iron",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Robot Vacuum Cleaner",
+  "slug": "robot-vacuum-cleaner",
+  "sku": "RM-APP-105",
+  "description": "Cleans floors by itself and returns to its dock to recharge.",
+  "price": 210000,
+  "stock": 6,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/VJCXHQGRVO.jpg",
+  "gallery": [],
+  "alt": "Robot Vacuum Cleaner",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Washing Machine",
+  "slug": "washing-machine",
+  "sku": "RM-APP-106",
+  "description": "Automatic washing machine with quick-wash programmes.",
+  "price": 560000,
+  "stock": 4,
+  "image": "https://live.staticflickr.com/65535/52703548731_9ec7feb2ca_b.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/51896389484_ec31a081a4_b.jpg"
+  ],
+  "alt": "Washing Machine",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Standing Fan",
+  "slug": "standing-fan",
+  "sku": "RM-APP-107",
+  "description": "Three-speed oscillating fan for cool, fresh air.",
+  "price": 48000,
+  "stock": 16,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJ3aGl0ZV9mYW5faGFyZHdvb2RfZmxvb3ItaW1hZ2Uta3liY2RqbWouanBn.jpg",
+  "gallery": [],
+  "alt": "Standing Fan",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Toaster",
+  "slug": "toaster",
+  "sku": "RM-APP-108",
+  "description": "Two-slice toaster with adjustable browning.",
+  "price": 26000,
+  "stock": 24,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/0UTZ00FWC6.jpg",
+  "gallery": [],
+  "alt": "Toaster",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Vacuum Cleaner",
+  "slug": "vacuum-cleaner",
+  "sku": "RM-APP-109",
+  "description": "Strong suction for carpets and hard floors.",
+  "price": 135000,
+  "stock": 8,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg5ODc4NTAtaW1hZ2Uta3d2eGI3NWEuanBn.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4OTg3ODQ5LWltYWdlLWt3dnVxNXh2LmpwZw.jpg"
+  ],
+  "alt": "Vacuum Cleaner",
+  "options": []
+ },
+ {
+  "category": "home-appliances",
+  "name": "Coffee Maker",
+  "slug": "coffee-maker",
+  "sku": "RM-APP-110",
+  "description": "Brews fresh filter coffee for the whole family.",
+  "price": 62000,
+  "stock": 14,
+  "image": "https://live.staticflickr.com/65535/54986417567_e52a012063_b.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/H8G7YBNYE0.jpg"
+  ],
+  "alt": "Coffee Maker",
+  "options": []
+ },
+ {
+  "category": "food-beverages",
+  "name": "Rwandan Arabica Coffee",
+  "slug": "rwandan-arabica-coffee-500g",
+  "sku": "RM-FOO-101",
+  "description": "Freshly roasted Arabica beans grown in Rwanda’s highlands, with a smooth, full flavour. Choose the pack weight.",
+  "price": 9500,
+  "stock": 80,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/OTQJFKY0L7.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/X2HTBSJDKF.jpg"
+  ],
+  "alt": "Rwandan Arabica Coffee",
+  "promotion": "Category Picks",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "500 g"
+     },
+     {
+      "label": "1 kg",
+      "price_delta": 8500
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Black Tea Leaves",
+  "slug": "black-tea-leaves-250g",
+  "sku": "RM-FOO-102",
+  "description": "Full-flavoured black tea from Rwandan estates. Choose the pack weight.",
+  "price": 4500,
+  "stock": 100,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/2WTD0XFFSD.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/52966189964_dfc19f689f_b.jpg"
+  ],
+  "alt": "Black Tea Leaves",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "250 g"
+     },
+     {
+      "label": "500 g",
+      "price_delta": 4000
+     },
+     {
+      "label": "1 kg",
+      "price_delta": 11500
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Natural Honey",
+  "slug": "natural-honey-500g",
+  "sku": "RM-FOO-103",
+  "description": "Pure, unprocessed honey with a rich natural taste, in a sealed jar. Choose the jar weight.",
+  "price": 8000,
+  "stock": 60,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/97LJAKWL36.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/54F76699E9.jpg"
+  ],
+  "alt": "Natural Honey",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "500 g"
+     },
+     {
+      "label": "1 kg",
+      "price_delta": 7000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Extra Virgin Olive Oil",
+  "slug": "extra-virgin-olive-oil",
+  "sku": "RM-FOO-104",
+  "description": "Cold-pressed extra virgin olive oil for cooking and salads. Choose the bottle size.",
+  "price": 14000,
+  "stock": 40,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTU5NjAwNi1pbWFnZS1rd3Z2bHlmaS5qcGc.jpg",
+  "gallery": [],
+  "alt": "Extra Virgin Olive Oil",
+  "options": [
+   {
+    "name": "Volume",
+    "values": [
+     {
+      "label": "500 ml"
+     },
+     {
+      "label": "1 L",
+      "price_delta": 12000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Long Grain Rice",
+  "slug": "long-grain-rice-5kg",
+  "sku": "RM-FOO-105",
+  "description": "Premium long grain rice that cooks light and fluffy. Choose the bag weight.",
+  "price": 9000,
+  "stock": 90,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/MS5GA8U814.jpg",
+  "gallery": [],
+  "alt": "Long Grain Rice",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "5 kg"
+     },
+     {
+      "label": "10 kg",
+      "price_delta": 8500
+     },
+     {
+      "label": "25 kg",
+      "price_delta": 33000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Dark Chocolate Bar",
+  "slug": "dark-chocolate-bar",
+  "sku": "RM-FOO-106",
+  "description": "Rich dark chocolate with 70% cocoa.",
+  "price": 3500,
+  "stock": 120,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/Z7A3GBMGOX.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/52283966121_d1a6781376_b.jpg"
+  ],
+  "alt": "Dark Chocolate Bar",
+  "options": []
+ },
+ {
+  "category": "food-beverages",
+  "name": "Mixed Nuts",
+  "slug": "mixed-nuts-400g",
+  "sku": "RM-FOO-107",
+  "description": "A roasted mix of cashews, almonds and peanuts. Choose the pack weight.",
+  "price": 7500,
+  "stock": 55,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZybnV0c19taXhlZF9udXRzX2Zvb2QtaW1hZ2Uta3liZDN0OGQuanBn.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/55604458561_a0bbda2309_b.jpg"
+  ],
+  "alt": "Mixed Nuts",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "400 g"
+     },
+     {
+      "label": "1 kg",
+      "price_delta": 10000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Fresh Orange Juice",
+  "slug": "fresh-orange-juice-1l",
+  "sku": "RM-FOO-108",
+  "description": "Pure orange juice with no added sugar. Choose the bottle size.",
+  "price": 3000,
+  "stock": 70,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2xyL3drMjE5NjM0OC1pbWFnZS5qcGc.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMTk5ODgzLWltYWdlLWt3dnc4a3R4LmpwZw.jpg"
+  ],
+  "alt": "Fresh Orange Juice",
+  "options": [
+   {
+    "name": "Volume",
+    "values": [
+     {
+      "label": "1 L"
+     },
+     {
+      "label": "2 L",
+      "price_delta": 2800
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Pasta",
+  "slug": "pasta-500g",
+  "sku": "RM-FOO-109",
+  "description": "Durum wheat pasta that cooks in ten minutes. Choose the pack weight.",
+  "price": 2500,
+  "stock": 110,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/PMLNPBT2T9.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/A06F9A9896.jpg"
+  ],
+  "alt": "Pasta",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "500 g"
+     },
+     {
+      "label": "1 kg",
+      "price_delta": 2300
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "food-beverages",
+  "name": "Assorted Spice Set",
+  "slug": "assorted-spice-set",
+  "sku": "RM-FOO-110",
+  "description": "Eight essential spices for everyday cooking.",
+  "price": 12000,
+  "stock": 35,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/JKL8K7OBGX.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/MGEIK1MVQX.jpg"
+  ],
+  "alt": "Assorted Spice Set",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "English Dictionary",
+  "slug": "english-dictionary",
+  "sku": "RM-BOO-101",
+  "description": "A comprehensive dictionary for students and professionals.",
+  "price": 18000,
+  "stock": 30,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/U74O1AOW5J.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/SWGUFUNFCX.jpg"
+  ],
+  "alt": "English Dictionary",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Mathematics Textbook",
+  "slug": "mathematics-textbook",
+  "sku": "RM-BOO-102",
+  "description": "Clear explanations and exercises for secondary school.",
+  "price": 15000,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/NAOWFGI5EF.jpg",
+  "gallery": [],
+  "alt": "Mathematics Textbook",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Bestselling Novel",
+  "slug": "bestselling-novel",
+  "sku": "RM-BOO-103",
+  "description": "A gripping story for your reading list.",
+  "price": 12000,
+  "stock": 40,
+  "image": "https://live.staticflickr.com/65535/51850227945_9cc9783022_b.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/HDWDWONFBI.jpg"
+  ],
+  "alt": "Bestselling Novel",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "World Atlas",
+  "slug": "world-atlas",
+  "sku": "RM-BOO-104",
+  "description": "Detailed maps of every region of the world.",
+  "price": 25000,
+  "stock": 18,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/ZZISUDDTDF.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/PT40EQG9IG.jpg"
+  ],
+  "alt": "World Atlas",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Desktop Globe",
+  "slug": "desktop-globe",
+  "sku": "RM-BOO-105",
+  "description": "A rotating globe for the classroom or study.",
+  "price": 32000,
+  "stock": 14,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/F3BLO7N7WB.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/RQYLV9LI6P.jpg"
+  ],
+  "alt": "Desktop Globe",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Children’s Picture Book",
+  "slug": "childrens-picture-book",
+  "sku": "RM-BOO-106",
+  "description": "Bright illustrations and simple words for young readers.",
+  "price": 8000,
+  "stock": 55,
+  "image": "https://live.staticflickr.com/65535/53457171953_e63932ca13_b.jpg",
+  "gallery": [],
+  "alt": "Children’s Picture Book",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Student Microscope",
+  "slug": "student-microscope",
+  "sku": "RM-BOO-107",
+  "description": "A sturdy microscope that brings biology lessons to life.",
+  "price": 85000,
+  "stock": 10,
+  "image": "https://live.staticflickr.com/65535/51399751246_0573bd2896_b.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/51400732455_e0be74a44d_b.jpg"
+  ],
+  "alt": "Student Microscope",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Exercise Books Pack",
+  "slug": "exercise-books-pack",
+  "sku": "RM-BOO-108",
+  "description": "Ten ruled exercise books for school.",
+  "price": 4000,
+  "stock": 150,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NTM2Njc2LWltYWdlLWt3dnZlcm44LmpwZw.jpg",
+  "gallery": [],
+  "alt": "Exercise Books Pack",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Reference Books Set",
+  "slug": "reference-books-set",
+  "sku": "RM-BOO-109",
+  "description": "A set of hardcover reference books for study and research.",
+  "price": 45000,
+  "stock": 12,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/W5VAXXV2RP.jpg",
+  "gallery": [],
+  "alt": "Reference Books Set",
+  "options": []
+ },
+ {
+  "category": "books-education",
+  "name": "Holy Bible",
+  "slug": "holy-bible",
+  "sku": "RM-BOO-110",
+  "description": "A clearly printed Bible with a durable cover.",
+  "price": 15000,
+  "stock": 40,
+  "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2lzMTY0ODUtaW1hZ2Uta3d2d3RmNHAuanBn.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/52485981909_fbd0b6ab9d_b.jpg"
+  ],
+  "alt": "Holy Bible",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Hard-Shell Suitcase",
+  "slug": "hard-shell-suitcase",
+  "sku": "RM-TRA-101",
+  "description": "A tough, lightweight suitcase with four smooth wheels. Choose the size for your trip.",
+  "price": 95000,
+  "stock": 14,
+  "image": "https://live.staticflickr.com/65535/52762285096_20960fa718_b.jpg",
+  "gallery": [],
+  "alt": "Hard-Shell Suitcase",
+  "promotion": "Category Picks",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "Cabin"
+     },
+     {
+      "label": "Medium",
+      "price_delta": 20000
+     },
+     {
+      "label": "Large",
+      "price_delta": 40000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Travel Backpack 40L",
+  "slug": "travel-backpack-40l",
+  "sku": "RM-TRA-102",
+  "description": "Roomy backpack with compartments for a week away.",
+  "price": 48000,
+  "stock": 20,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/LBOGQME99N.jpg",
+  "gallery": [],
+  "alt": "Travel Backpack 40L",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Duffel Bag",
+  "slug": "duffel-bag",
+  "sku": "RM-TRA-103",
+  "description": "A flexible bag for the gym or a weekend trip.",
+  "price": 35000,
+  "stock": 25,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMTc2NDUwLXdpa2ltZWRpYS1pbWFnZS1rb3dncW9wZS5qcGc.jpg",
+  "gallery": [],
+  "alt": "Duffel Bag",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Memory Foam Travel Pillow",
+  "slug": "memory-foam-travel-pillow",
+  "sku": "RM-TRA-104",
+  "description": "A soft memory-foam pillow for restful journeys.",
+  "price": 9000,
+  "stock": 45,
+  "image": "https://live.staticflickr.com/65535/51383599286_e5857535e5_b.jpg",
+  "gallery": [],
+  "alt": "Memory Foam Travel Pillow",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Passport Holder",
+  "slug": "passport-holder",
+  "sku": "RM-TRA-105",
+  "description": "Keeps your passport and cards safe and tidy.",
+  "price": 7000,
+  "stock": 60,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/6KKR2X9MGV.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/VECQBVM0GI.jpg"
+  ],
+  "alt": "Passport Holder",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Vintage Leather Suitcase",
+  "slug": "vintage-leather-suitcase",
+  "sku": "RM-TRA-106",
+  "description": "A classic leather suitcase with brass fittings.",
+  "price": 78000,
+  "stock": 8,
+  "image": "https://live.staticflickr.com/65535/55410760344_4ac103a7b0_b.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMTY1NDQ1LWltYWdlLWt3dnk2a282LmpwZw.jpg"
+  ],
+  "alt": "Vintage Leather Suitcase",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Toiletry Bag",
+  "slug": "toiletry-bag",
+  "sku": "RM-TRA-107",
+  "description": "Water-resistant bag for travel essentials.",
+  "price": 12000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/DEFVENVICA.jpg",
+  "gallery": [],
+  "alt": "Toiletry Bag",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Cabin Trolley Bag",
+  "slug": "cabin-trolley-bag",
+  "sku": "RM-TRA-108",
+  "description": "Cabin-sized trolley that fits overhead lockers.",
+  "price": 72000,
+  "stock": 16,
+  "image": "https://live.staticflickr.com/65535/54668901577_71a84da570_b.jpg",
+  "gallery": [],
+  "alt": "Cabin Trolley Bag",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Canvas Rucksack",
+  "slug": "canvas-rucksack",
+  "sku": "RM-TRA-109",
+  "description": "A rugged canvas rucksack with leather straps.",
+  "price": 42000,
+  "stock": 18,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/FPZ4QSV64F.jpg",
+  "gallery": [],
+  "alt": "Canvas Rucksack",
+  "options": []
+ },
+ {
+  "category": "travel-luggage",
+  "name": "Leather Messenger Bag",
+  "slug": "leather-messenger-bag",
+  "sku": "RM-TRA-110",
+  "description": "A handsome leather bag for travel documents and a laptop.",
+  "price": 52000,
+  "stock": 14,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/B5RV44M0DN.jpg",
+  "gallery": [],
+  "alt": "Leather Messenger Bag",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Acoustic Guitar",
+  "slug": "acoustic-guitar",
+  "sku": "RM-MUS-101",
+  "description": "Full-size acoustic guitar with a warm, bright tone.",
+  "price": 120000,
+  "stock": 10,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJndWl0YXJfbXVzaWNfc3BhbmlzaF9ndWl0YXItaW1hZ2Uta3liZGs0Z2suanBn.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/LBCPMZCQPT.jpg"
+  ],
+  "alt": "Acoustic Guitar",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Electric Guitar",
+  "slug": "electric-guitar",
+  "sku": "RM-MUS-102",
+  "description": "Solid-body electric guitar ready for the stage.",
+  "price": 280000,
+  "stock": 5,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/LZDL90URQB.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/YZYJQV4SIV.jpg"
+  ],
+  "alt": "Electric Guitar",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Digital Keyboard 61 Keys",
+  "slug": "digital-keyboard-61-keys",
+  "sku": "RM-MUS-103",
+  "description": "61-key keyboard with built-in rhythms and lessons.",
+  "price": 165000,
+  "stock": 8,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/TNDRHVWFHH.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/PY9FADUKWX.jpg"
+  ],
+  "alt": "Digital Keyboard 61 Keys",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Drum Set",
+  "slug": "drum-set",
+  "sku": "RM-MUS-104",
+  "description": "Five-piece drum kit with cymbals and stool.",
+  "price": 520000,
+  "stock": 3,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/1O5MDHQP1Q.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/O61HO0R6HH.jpg"
+  ],
+  "alt": "Drum Set",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Violin",
+  "slug": "violin",
+  "sku": "RM-MUS-105",
+  "description": "Student violin supplied with bow and case.",
+  "price": 95000,
+  "stock": 7,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/YZ00UZN69T.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/0NJ7O8YWBG.jpg"
+  ],
+  "alt": "Violin",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Ukulele",
+  "slug": "ukulele",
+  "sku": "RM-MUS-106",
+  "description": "Cheerful soprano ukulele that is easy to learn.",
+  "price": 42000,
+  "stock": 15,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/5ZPN66JSA4.jpg",
+  "gallery": [],
+  "alt": "Ukulele",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Microphone",
+  "slug": "microphone",
+  "sku": "RM-MUS-107",
+  "description": "Dynamic microphone for singing and speech.",
+  "price": 38000,
+  "stock": 20,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/ZHNV9TMT7A.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/H3V72OR6KN.jpg"
+  ],
+  "alt": "Microphone",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Trumpet",
+  "slug": "trumpet",
+  "sku": "RM-MUS-108",
+  "description": "Brass trumpet with a bright, clear sound.",
+  "price": 180000,
+  "stock": 4,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/JG5FMZZUIZ.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/FA746BB4CD.jpg"
+  ],
+  "alt": "Trumpet",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Classical Guitar",
+  "slug": "classical-guitar",
+  "sku": "RM-MUS-109",
+  "description": "Nylon-string classical guitar with a mellow tone.",
+  "price": 98000,
+  "stock": 9,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJndWl0YXJfcm9wZXNfaW5zdHJ1bWVudF9tdXNpY18xLWltYWdlLWt5YmRqdW1jLmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMDY5Mjc2LXdpa2ltZWRpYS1pbWFnZS1rb3dmdHN3bS5qcGc.jpg"
+  ],
+  "alt": "Classical Guitar",
+  "options": []
+ },
+ {
+  "category": "musical-instruments",
+  "name": "Traditional Drum",
+  "slug": "traditional-drum",
+  "sku": "RM-MUS-110",
+  "description": "Hand-carved drum with a deep, resonant tone.",
+  "price": 65000,
+  "stock": 9,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMTMzNzgzLWltYWdlLWt3dndjZDBrLmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg5ODIzNjQtaW1hZ2Uta3d2dXFkejEuanBn.jpg"
+  ],
+  "alt": "Traditional Drum",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Steel Watering Can 10L",
+  "slug": "steel-watering-can-10l",
+  "sku": "RM-GAR-101",
+  "description": "A galvanised steel watering can that lasts for years.",
+  "price": 18000,
+  "stock": 25,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHUyMzMyODg2LWltYWdlLWt3dndtM2M3LmpwZw.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJ3YXRlcmluZ19jYW5fc3ByaW5rbGVyX3Zlc3NlbF8xLWltYWdlLWt5YmNieXBzLmpwZw.jpg"
+  ],
+  "alt": "Steel Watering Can 10L",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Plastic Watering Can",
+  "slug": "plastic-watering-can",
+  "sku": "RM-GAR-102",
+  "description": "A 10-litre can for watering plants and seedlings.",
+  "price": 9000,
+  "stock": 40,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJ3YXRlcmluZ19jYW5fd2V0X3dhdGVyLWltYWdlLWt5YmNjMDFoLmpwZw.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/55603807611_eb0ecea9f9_b.jpg"
+  ],
+  "alt": "Plastic Watering Can",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Garden Tool Set",
+  "slug": "garden-tool-set",
+  "sku": "RM-GAR-103",
+  "description": "Trowel, fork and pruner for everyday gardening.",
+  "price": 26000,
+  "stock": 22,
+  "image": "https://live.staticflickr.com/65535/55395556340_2ce26a3e33_b.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/55395160951_8307acc8b6_b.jpg"
+  ],
+  "alt": "Garden Tool Set",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Ceramic Flower Pot",
+  "slug": "ceramic-flower-pot",
+  "sku": "RM-GAR-104",
+  "description": "A glazed pot for indoor and outdoor plants.",
+  "price": 8000,
+  "stock": 50,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/MDXQNZYYMM.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/2C2A052756.jpg"
+  ],
+  "alt": "Ceramic Flower Pot",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Outdoor Chair",
+  "slug": "outdoor-chair",
+  "sku": "RM-GAR-105",
+  "description": "A comfortable chair for the veranda or garden.",
+  "price": 45000,
+  "stock": 14,
+  "image": "https://live.staticflickr.com/65535/53112423350_5b605e4cf5_b.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/77AD8564CC.jpg"
+  ],
+  "alt": "Outdoor Chair",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Lawn Mower",
+  "slug": "lawn-mower",
+  "sku": "RM-GAR-106",
+  "description": "Petrol lawn mower for a neat, even cut.",
+  "price": 290000,
+  "stock": 4,
+  "image": "https://live.staticflickr.com/65535/51541487181_2375e4aa18_b.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJsYXduX21vd2VyX3JvYm90X2dyYXNzXzAtaW1hZ2Uta3liZGVnbGYuanBn.jpg"
+  ],
+  "alt": "Lawn Mower",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Charcoal Barbecue Grill",
+  "slug": "charcoal-barbecue-grill",
+  "sku": "RM-GAR-107",
+  "description": "Portable grill for cooking outdoors.",
+  "price": 78000,
+  "stock": 10,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/LVXXHV4D98.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/04XU0KPGN0.jpg"
+  ],
+  "alt": "Charcoal Barbecue Grill",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Vegetable Seedling Starter Pack",
+  "slug": "vegetable-seedling-starter-pack",
+  "sku": "RM-GAR-108",
+  "description": "Seeds and starter soil for a kitchen garden.",
+  "price": 3500,
+  "stock": 120,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/FSKMJDOOMB.jpg",
+  "gallery": [],
+  "alt": "Vegetable Seedling Starter Pack",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Wheelbarrow",
+  "slug": "wheelbarrow",
+  "sku": "RM-GAR-109",
+  "description": "Strong steel wheelbarrow for garden and building work.",
+  "price": 68000,
+  "stock": 8,
+  "image": "https://live.staticflickr.com/65535/55298389408_e19581f4e4_b.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2Zyd2hlZWxiYXJyb3dfZ2FyZGVuX2JhcnJvd183MTY3MTMtaW1hZ2Uta3liYWhjenEuanBn.jpg"
+  ],
+  "alt": "Wheelbarrow",
+  "options": []
+ },
+ {
+  "category": "garden-outdoor",
+  "name": "Hammock",
+  "slug": "hammock",
+  "sku": "RM-GAR-110",
+  "description": "A woven hammock for relaxing in the shade.",
+  "price": 34000,
+  "stock": 16,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/9E975C5901.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/DSSPYT64JZ.jpg"
+  ],
+  "alt": "Hammock",
+  "options": []
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Dry Dog Food",
+  "slug": "dry-dog-food-5kg",
+  "sku": "RM-PET-101",
+  "description": "Complete, balanced dry food for adult dogs. Choose the bag weight.",
+  "price": 28000,
+  "stock": 30,
+  "image": "https://live.staticflickr.com/65535/55174267871_9f886b5436_b.jpg",
+  "gallery": [],
+  "alt": "Dry Dog Food",
+  "promotion": "Category Picks",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "5 kg"
+     },
+     {
+      "label": "10 kg",
+      "price_delta": 25000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Cat Treats",
+  "slug": "cat-treats-500g",
+  "sku": "RM-PET-102",
+  "description": "Crunchy treats that cats love, for rewards and training. Choose the pack weight.",
+  "price": 9000,
+  "stock": 35,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/7W8LJCJKZU.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/UG19GNLX5V.jpg"
+  ],
+  "alt": "Cat Treats",
+  "options": [
+   {
+    "name": "Weight",
+    "values": [
+     {
+      "label": "500 g"
+     },
+     {
+      "label": "1 kg",
+      "price_delta": 8000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Dog Leash and Collar",
+  "slug": "dog-leash-and-collar",
+  "sku": "RM-PET-103",
+  "description": "Strong nylon leash with an adjustable collar.",
+  "price": 9000,
+  "stock": 45,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/YTB7ZXMUQQ.jpg",
+  "gallery": [],
+  "alt": "Dog Leash and Collar",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M"
+     },
+     {
+      "label": "L"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Pet Bed",
+  "slug": "pet-bed",
+  "sku": "RM-PET-104",
+  "description": "A soft, washable bed for cats and small dogs.",
+  "price": 26000,
+  "stock": 18,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/2WD5CKXI2P.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/HF0VBXDBJG.jpg"
+  ],
+  "alt": "Pet Bed",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     {
+      "label": "S"
+     },
+     {
+      "label": "M",
+      "price_delta": 8000
+     },
+     {
+      "label": "L",
+      "price_delta": 16000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Pet Feeding Bowl",
+  "slug": "pet-feeding-bowl",
+  "sku": "RM-PET-105",
+  "description": "A non-slip stainless steel bowl for food or water that is easy to clean.",
+  "price": 6500,
+  "stock": 60,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMTc2OTIxLXdpa2ltZWRpYS1pbWFnZS1rb3dpdXJvdy5qcGc.jpg",
+  "gallery": [],
+  "alt": "Pet Feeding Bowl",
+  "options": []
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Cat Toy Set",
+  "slug": "cat-toy-set",
+  "sku": "RM-PET-106",
+  "description": "A set of toys to keep cats active.",
+  "price": 7000,
+  "stock": 40,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/LPZFCLQN45.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/2WP1D0T0L4.jpg"
+  ],
+  "alt": "Cat Toy Set",
+  "options": []
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Aquarium Fish Tank",
+  "slug": "aquarium-fish-tank",
+  "sku": "RM-PET-107",
+  "description": "A clear glass tank for tropical fish, with a fitted cover. Choose the capacity.",
+  "price": 85000,
+  "stock": 8,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/5KFS97IJNK.jpg",
+  "gallery": [],
+  "alt": "Aquarium Fish Tank",
+  "options": [
+   {
+    "name": "Capacity",
+    "values": [
+     {
+      "label": "60 L"
+     },
+     {
+      "label": "120 L",
+      "price_delta": 70000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Aquarium Fish Food",
+  "slug": "aquarium-fish-food",
+  "sku": "RM-PET-108",
+  "description": "Balanced flakes for healthy, colourful fish.",
+  "price": 5000,
+  "stock": 60,
+  "image": "https://live.staticflickr.com/65535/49167981507_9a50dc191c_b.jpg",
+  "gallery": [],
+  "alt": "Aquarium Fish Food",
+  "options": []
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Plush Dog Toy",
+  "slug": "plush-dog-toy",
+  "sku": "RM-PET-109",
+  "description": "A soft, squeaky toy for gentle play.",
+  "price": 8000,
+  "stock": 40,
+  "image": "https://live.staticflickr.com/65535/51322712866_5ee9ae9893_b.jpg",
+  "gallery": [],
+  "alt": "Plush Dog Toy",
+  "options": []
+ },
+ {
+  "category": "pet-supplies",
+  "name": "Dog Chew Toy",
+  "slug": "dog-chew-toy",
+  "sku": "RM-PET-110",
+  "description": "A tough chew toy for playful dogs.",
+  "price": 5000,
+  "stock": 70,
+  "image": "https://live.staticflickr.com/65535/50768224853_40e1e06047_b.jpg",
+  "gallery": [
+   "https://live.staticflickr.com/65535/51786522605_8febe55c72_b.jpg"
+  ],
+  "alt": "Dog Chew Toy",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Wireless Game Controller",
+  "slug": "wireless-game-controller",
+  "sku": "RM-GAM-101",
+  "description": "Wireless controller with responsive buttons and triggers.",
+  "price": 55000,
+  "stock": 25,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/D9ET42KESB.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/B3FJDNOAMI.jpg"
+  ],
+  "alt": "Wireless Game Controller",
+  "promotion": "Category Picks",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Gaming Headset",
+  "slug": "gaming-headset",
+  "sku": "RM-GAM-102",
+  "description": "Surround-sound headset with a noise-cancelling microphone.",
+  "price": 48000,
+  "stock": 20,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/674UH7HXHE.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/NV7H1CLTC2.jpg"
+  ],
+  "alt": "Gaming Headset",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Video Game Console",
+  "slug": "video-game-console",
+  "sku": "RM-GAM-103",
+  "description": "A home console for the latest games in sharp detail. Choose the storage size.",
+  "price": 620000,
+  "stock": 5,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/BA8GFCHSCB.jpg",
+  "gallery": [],
+  "alt": "Video Game Console",
+  "options": [
+   {
+    "name": "Storage",
+    "values": [
+     {
+      "label": "512GB"
+     },
+     {
+      "label": "1TB",
+      "price_delta": 90000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Chess Set",
+  "slug": "chess-set",
+  "sku": "RM-GAM-104",
+  "description": "Classic wooden chess set with a folding board.",
+  "price": 22000,
+  "stock": 28,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/NUAITIXILP.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/O23ZSQAZFY.jpg"
+  ],
+  "alt": "Chess Set",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Playing Cards",
+  "slug": "playing-cards",
+  "sku": "RM-GAM-105",
+  "description": "A durable deck of standard playing cards.",
+  "price": 3000,
+  "stock": 150,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/C8301OWBND.jpg",
+  "gallery": [],
+  "alt": "Playing Cards",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Family Board Game",
+  "slug": "family-board-game",
+  "sku": "RM-GAM-106",
+  "description": "A fun strategy game for the whole family.",
+  "price": 26000,
+  "stock": 22,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4MTg2NzktaW1hZ2Uta3d2eGZsZWkuanBn.jpg",
+  "gallery": [],
+  "alt": "Family Board Game",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Jigsaw Puzzle 1000 Pieces",
+  "slug": "jigsaw-puzzle-1000-pieces",
+  "sku": "RM-GAM-107",
+  "description": "A relaxing 1000-piece puzzle.",
+  "price": 14000,
+  "stock": 35,
+  "image": "https://live.staticflickr.com/65535/52191012401_5c86a21dd2_b.jpg",
+  "gallery": [],
+  "alt": "Jigsaw Puzzle 1000 Pieces",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Virtual Reality Headset",
+  "slug": "virtual-reality-headset",
+  "sku": "RM-GAM-108",
+  "description": "Step inside games and films with immersive VR.",
+  "price": 320000,
+  "stock": 6,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/THLJIUOKXH.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/PFHFKXTMYD.jpg"
+  ],
+  "alt": "Virtual Reality Headset",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Word Tile Game",
+  "slug": "word-tile-game",
+  "sku": "RM-GAM-109",
+  "description": "A classic word-building game with wooden letter tiles.",
+  "price": 19000,
+  "stock": 25,
+  "image": "https://cdn.stocksnap.io/img-thumbs/960w/DWU18AJQFW.jpg",
+  "gallery": [
+   "https://cdn.stocksnap.io/img-thumbs/960w/BLRAORQYEP.jpg"
+  ],
+  "alt": "Word Tile Game",
+  "options": []
+ },
+ {
+  "category": "gaming-entertainment",
+  "name": "Dart Board Set",
+  "slug": "dart-board-set",
+  "sku": "RM-GAM-110",
+  "description": "Tournament-size dart board with six darts.",
+  "price": 32000,
+  "stock": 15,
+  "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvc3YyMjI3NjctaW1hZ2Uta3d5bXk2MXYuanBn.jpg",
+  "gallery": [
+   "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZyZWVyYW5nZXBleGVsczAyMDU5LWltYWdlLWt3dnd6Z2QzLmpwZw.jpg"
+  ],
+  "alt": "Dart Board Set",
+  "options": []
+ }
+]

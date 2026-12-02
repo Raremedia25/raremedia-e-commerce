@@ -1,0 +1,13 @@
+-- RAREMEDIA E-COMMERCE: let visitors read the catalogue on every Supabase project.
+-- Run AFTER 0005_categories.sql. Safe to run more than once.
+--
+-- The catalogue policies from 0001 read "is_active or public.is_admin()" for
+-- visitors as well as signed-in users, but 0001 allowed only signed-in users
+-- to call is_admin(). On Supabase projects that grant function access to the
+-- API roles by default this went unnoticed; on newer projects, which do not,
+-- every visitor request for categories, products, product images or
+-- promotions failed with "permission denied for function is_admin".
+--
+-- is_admin() is safe for visitors to call: it only reports whether the caller
+-- is an admin, and for a visitor the answer is always false.
+grant execute on function public.is_admin() to anon, authenticated;

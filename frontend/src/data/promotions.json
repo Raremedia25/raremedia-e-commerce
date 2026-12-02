@@ -1,0 +1,14 @@
+{
+ "Category Picks": {
+  "description": "One selected product from every category at a special price.",
+  "discount_type": "percentage",
+  "discount_value": 15,
+  "days": 30
+ },
+ "Tech Week": {
+  "description": "Savings on selected electronics and computers.",
+  "discount_type": "percentage",
+  "discount_value": 10,
+  "days": 14
+ }
+}

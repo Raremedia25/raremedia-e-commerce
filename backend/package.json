@@ -1,0 +1,17 @@
+{
+  "name": "raremedia-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Database for RAREMEDIA E-COMMERCE: Supabase migrations, seed data and database tests.",
+  "scripts": {
+    "test": "node tests/db/checkout.test.mjs && node tests/db/products.test.mjs",
+    "test:db": "node tests/db/checkout.test.mjs",
+    "test:products": "node tests/db/products.test.mjs",
+    "seed:build": "node scripts/build-product-seed.mjs",
+    "db:bundle": "node scripts/build-setup-sql.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.16"
+  }
+}

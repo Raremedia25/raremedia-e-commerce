@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------------------
+   RAREMEDIA design system
+   Colours, fonts, shadows and radii live in tailwind.config.js.
+   The classes below are the shared building blocks: buttons, form controls,
+   panels and cards. Pages compose these instead of restyling each element.
+   --------------------------------------------------------------------------- */
+
+:root { font-family: 'DM Sans', system-ui, sans-serif; color: #101b35; background: #fff; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-width: 320px; overflow-x: hidden; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; border-radius: 6px; }
+::selection { background: #dbeafe; }
+
+/* Layout */
+/* .container-shell: full-width sections (header, footer, home, shop). It follows the screen up to very large monitors.
+   .container-page: pages that are read or filled in (product, cart, checkout, account, admin); wider text lines and
+   form fields than this become hard to use. */
+.container-shell { width: min(1920px, calc(100% - 48px)); margin-inline: auto; }
+.container-page { width: min(1480px, calc(100% - 48px)); margin-inline: auto; }
+@media (min-width: 1280px) { .container-shell { width: min(1920px, calc(100% - 80px)); } .container-page { width: min(1480px, calc(100% - 80px)); } }
+/* The bag on the right while browsing (wide screens). --header-h is measured by the sidebar itself. */
+.cart-sidebar { --cart-w: 320px; width: var(--cart-w); top: var(--header-h, 132px); height: var(--cart-h, calc(100vh - var(--header-h, 132px))); }
+@media (min-width: 1536px) { .cart-sidebar { --cart-w: 360px; } }
+@media (min-width: 1280px) { .with-cart-sidebar .chat-dock { right: calc(320px + 24px); } }
+@media (min-width: 1536px) { .with-cart-sidebar .chat-dock { right: calc(360px + 24px); } }
+@media print {
+  .app-main > :not(.print-area), .cart-sidebar, .no-print, main a.primary-button, main a.secondary-button, main button, main nav { display: none !important; }
+  .app-main { padding-bottom: 0; }
+  .panel { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+/* Room for the fixed mobile tab bar (and for a page's own sticky action bar above it). */
+.app-main { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+.app-main[data-sticky-action="true"] { padding-bottom: calc(136px + env(safe-area-inset-bottom)); }
+@media (min-width: 1024px) { .app-main, .app-main[data-sticky-action="true"] { padding-bottom: 0; } }
+
+/* Buttons */
+.primary-button, .secondary-button, .accent-button, .dark-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; border-radius: 999px;
+  padding: 0 24px; font-size: 14px; font-weight: 700; letter-spacing: -.005em; text-align: center;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .12s ease, box-shadow .18s ease;
+}
+.primary-button { background: #2563eb; color: #fff; box-shadow: 0 8px 20px rgba(37, 99, 235, .22); }
+.primary-button:hover { background: #1d4ed8; box-shadow: 0 10px 24px rgba(37, 99, 235, .3); }
+.secondary-button { border: 1px solid #d9e0ec; background: #fff; color: #101b35; }
+.secondary-button:hover { border-color: #2563eb; color: #2563eb; }
+.accent-button { background: #f59e0b; color: #101b35; box-shadow: 0 8px 20px rgba(245, 158, 11, .25); }
+.accent-button:hover { background: #fbbf24; }
+.dark-button { background: #101b35; color: #fff; }
+.dark-button:hover { background: #1b2b52; }
+.primary-button:active, .secondary-button:active, .accent-button:active, .dark-button:active { transform: scale(.975); }
+.primary-button:disabled, .secondary-button:disabled, .accent-button:disabled, .dark-button:disabled { cursor: not-allowed; opacity: .5; transform: none; box-shadow: none; }
+.icon-button { display: inline-flex; height: 44px; width: 44px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 999px; color: #101b35; transition: background-color .18s ease, color .18s ease; }
+.icon-button:hover { background: #eff6ff; color: #2563eb; }
+.chip { display: inline-flex; flex-shrink: 0; align-items: center; gap: 6px; min-height: 38px; border: 1px solid #e2e8f0; border-radius: 999px; background: #fff; padding: 0 16px; font-size: 13px; font-weight: 600; color: #475569; white-space: nowrap; transition: all .18s ease; }
+.chip:hover { border-color: #101b35; color: #101b35; }
+.chip[data-active="true"] { border-color: #101b35; background: #101b35; color: #fff; }
+
+/* Surfaces */
+.panel { border: 1px solid #e9edf5; border-radius: 20px; background: #fff; padding: 20px; }
+.eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #2563eb; }
+.skeleton { background: linear-gradient(90deg, #f1f5f9 25%, #e8edf5 37%, #f1f5f9 63%); background-size: 400% 100%; animation: shimmer 1.4s ease infinite; }
+@keyframes shimmer { 0% { background-position: 100% 0; } 100% { background-position: 0 0; } }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Product card */
+.product-card { position: relative; display: flex; min-width: 0; flex-direction: column; border: 1px solid #e9edf5; border-radius: 18px; background: #fff; padding: 10px; transition: box-shadow .22s ease, transform .22s ease, border-color .22s ease; }
+@media (hover: hover) { .product-card:hover { border-color: transparent; box-shadow: 0 18px 44px rgba(16, 27, 53, .13); transform: translateY(-3px); } }
+@media (min-width: 640px) { .product-card { padding: 12px; } }
+
+/* Category tile */
+.category-tile { position: relative; display: block; overflow: hidden; aspect-ratio: 1 / 1.08; border-radius: 20px; background: #e2e8f0; }
+.category-tile img { height: 100%; width: 100%; object-fit: cover; transition: transform .7s ease; }
+.category-tile:hover img { transform: scale(1.06); }
+
+/* Form controls */
+.field-label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #101b35; }
+.field-input { display: block; width: 100%; min-height: 48px; border: 1px solid #d9e0ec; border-radius: 12px; background: #fff; padding: 11px 14px; font-size: 16px; color: #101b35; outline: none; transition: border-color .2s ease, box-shadow .2s ease; }
+.field-input::placeholder { color: #94a3b8; }
+.field-input:focus { border-color: #2563eb; box-shadow: 0 0 0 4px #dbeafe; }
+.field-input:disabled { background: #f1f5f9; color: #64748b; }
+.field-input[aria-invalid="true"] { border-color: #e83d55; }
+.field-error { margin-top: 5px; font-size: 12px; font-weight: 600; color: #e83d55; }
+.field-hint { margin-top: 5px; font-size: 12px; color: #64748b; }
+.choice-card { display: flex; cursor: pointer; align-items: flex-start; gap: 12px; border: 1px solid #d9e0ec; border-radius: 14px; background: #fff; padding: 14px 16px; transition: border-color .2s ease, background .2s ease; }
+.choice-card:hover { border-color: #93b4f5; }
+.choice-card[data-selected="true"] { border-color: #2563eb; background: #eff6ff; }
+
+/* Footer */
+.footer-heading { font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #fff; }
+
+@media (min-width: 640px) { .panel { padding: 28px; } .field-input { font-size: 14px; } }
+@media (max-width: 640px) { .container-shell, .container-page { width: calc(100% - 32px); } }
+@media (max-width: 359px) { .container-shell, .container-page { width: calc(100% - 24px); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

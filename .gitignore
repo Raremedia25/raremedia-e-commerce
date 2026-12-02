@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+
+# Browser test output
+frontend/tests/e2e/screenshots
+frontend/tests/e2e/.dist
+frontend/tests/e2e/.dist-demo
