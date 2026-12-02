@@ -80,7 +80,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       options: {
         // Copied into public.profiles by the handle_new_user() database trigger.
         data: { full_name: fullName.trim(), phone: phone.trim(), preferred_language: locale },
-        emailRedirectTo: `${window.location.origin}/login`,
+        emailRedirectTo: `${window.location.origin}${import.meta.env.BASE_URL}login`,
       },
     })
     if (error) throw toAppError(error)
@@ -96,7 +96,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const requestPasswordReset = useCallback(async (email: string) => {
     const { error } = await client().auth.resetPasswordForEmail(email.trim(), {
-      redirectTo: `${window.location.origin}/reset-password`,
+      redirectTo: `${window.location.origin}${import.meta.env.BASE_URL}reset-password`,
     })
     if (error) throw toAppError(error)
   }, [])

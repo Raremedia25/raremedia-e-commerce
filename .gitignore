@@ -9,3 +9,4 @@ dist
 frontend/tests/e2e/screenshots
 frontend/tests/e2e/.dist
 frontend/tests/e2e/.dist-demo
+frontend/.pages-dist

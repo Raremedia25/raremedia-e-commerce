@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
+    "deploy": "node scripts/deploy-github-pages.mjs",
     "typecheck": "tsc -b",
     "test:e2e": "node tests/e2e/storefront.e2e.mjs",
     "test:catalogue": "node tests/e2e/catalogue.e2e.mjs"
